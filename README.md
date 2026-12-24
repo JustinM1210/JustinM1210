@@ -1,16 +1,17 @@
-## Hi there 👋
+# Sup, I'm JustinM1210
 
-<!--
-**JustinM1210/JustinM1210** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student · Rust
 
-Here are some ideas to get you started:
+Thinking in code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Quick intro:** CS student · Rust.
+
+**Random fact:** I read changelogs for fun.
+
+**These days:** Building a static site generator; Exploring side projects; Learning Haskell and C#.
+
+**Toolbox:** Zig, PHP, Python & pandas, SQL & PostgreSQL, Python, JavaScript & React
+
+**Interests:** performance, testing and developer tooling
+
+Happy coding!
